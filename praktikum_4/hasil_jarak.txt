@@ -1,0 +1,11 @@
+Partikel 1 | Posisi: (10, 5) | Jarak: 5
+Partikel 2 | Posisi: (-3, 4) | Jarak: 8.06226
+Partikel 3 | Posisi: (12.5, -8.2) | Jarak: 15.1819
+Partikel 4 | Posisi: (0, 15) | Jarak: 11.1803
+Partikel 5 | Posisi: (25.4, 11.1) | Jarak: 21.2925
+Partikel 6 | Posisi: (-8.8, -8.8) | Jarak: 19.5161
+Partikel 7 | Posisi: (-9, -1) | Jarak: 15.2315
+Partikel 8 | Posisi: (-10.2, 5.2) | Jarak: 15.2013
+Partikel 9 | Posisi: (-33.4, 2.3) | Jarak: 38.4948
+Partikel 10 | Posisi: (0.12, 2.89) | Jarak: 5.31662
+Partikel 11 | Posisi: (10.34, 22.31) | Jarak: 18.115
